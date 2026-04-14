@@ -66,7 +66,7 @@ This project is configured to automatically deploy to GitHub Pages when you push
 
 3. **Automatic deployment:**
    - The GitHub Actions workflow will automatically build and deploy your app
-   - Your site will be available at: `https://yourusername.github.io/GymFlow/`
+   - Your site will be available at: `https://carefree-ladka.github.io/gym-tracker-pro/`
    - Check the Actions tab to monitor deployment progress
 
 ### Manual Deployment:
