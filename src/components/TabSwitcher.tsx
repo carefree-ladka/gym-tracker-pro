@@ -1,5 +1,5 @@
 import { memo } from 'react'
-import { Dumbbell, UtensilsCrossed } from 'lucide-react'
+import { Dumbbell, UtensilsCrossed, Flame } from 'lucide-react'
 import { TabType } from '../shared'
 
 interface TabSwitcherProps {
@@ -14,6 +14,21 @@ export const TabSwitcher = memo(({ activeTab, onTabChange }: TabSwitcherProps) =
       role="tablist"
       aria-label="Main navigation"
     >
+      <button
+        onClick={() => onTabChange('warmup')}
+        className={`flex-1 py-4 px-6 rounded-2xl font-semibold transition-all duration-300 flex items-center justify-center gap-2 ${
+          activeTab === 'warmup'
+            ? 'bg-gradient-to-r from-orange-500 to-red-500 text-white shadow-lg'
+            : 'text-gray-400 hover:bg-gray-800 hover:text-gray-200'
+        }`}
+        role="tab"
+        aria-selected={activeTab === 'warmup'}
+        aria-controls="warmup-panel"
+        aria-label="View warm-up exercises"
+      >
+        <Flame className="w-5 h-5" aria-hidden="true" />
+        Warm-Up
+      </button>
       <button
         onClick={() => onTabChange('workout')}
         className={`flex-1 py-4 px-6 rounded-2xl font-semibold transition-all duration-300 flex items-center justify-center gap-2 ${

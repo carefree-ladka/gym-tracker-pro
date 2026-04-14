@@ -44,11 +44,20 @@ export interface DailyTargets {
   water: string
 }
 
+export interface WarmUpExercise {
+  name: string
+  duration: string
+  reps?: string
+  description: string
+  image: string
+}
+
 export interface WorkoutData {
   userProfile: UserProfile
   weeklySchedule: Record<DayKey, DayWorkout>
   mealPlan: Record<string, Meal>
   dailyTargets: DailyTargets
+  warmUp: WarmUpExercise[]
 }
 
-export type TabType = 'workout' | 'meals'
+export type TabType = 'workout' | 'meals' | 'warmup'

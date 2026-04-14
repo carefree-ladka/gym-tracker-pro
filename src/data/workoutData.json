@@ -297,5 +297,77 @@
     "carbs": "350-400g",
     "fats": "70-90g",
     "water": "3-4 liters"
-  }
+  },
+  "warmUp": [
+    {
+      "name": "Jumping Jacks",
+      "duration": "2 minutes",
+      "reps": "30-40 reps",
+      "description": "Full body warm-up to increase heart rate and blood flow",
+      "image": "https://www.nerdfitness.com/wp-content/uploads/2023/10/Jumping-Jacks.gif"
+    },
+    {
+      "name": "Arm Circles",
+      "duration": "1 minute",
+      "reps": "15 forward, 15 backward",
+      "description": "Loosens shoulder joints and prepares upper body",
+      "image": "https://www.nerdfitness.com/wp-content/uploads/2023/10/Arm-Circles.gif"
+    },
+    {
+      "name": "Hip Mobility Leg Swings",
+      "duration": "1 minute",
+      "reps": "10 each leg",
+      "description": "Dynamic hip mobility and leg warm-up",
+      "image": "https://www.nerdfitness.com/wp-content/uploads/2021/01/leg-swing-warm-up.gif"
+    },
+        {
+      "name": "Side Leg Swings",
+      "duration": "1 minute",
+      "reps": "10 each leg",
+      "description": "Dynamic hip mobility and leg warm-up",
+      "image": "https://www.nerdfitness.com/wp-content/uploads/2021/01/leg-swing-side-warm-up.gif"
+    },
+    {
+      "name": "Bodyweight Squats",
+      "duration": "1 minute",
+      "reps": "15-20 reps",
+      "description": "Activates lower body muscles and improves mobility",
+      "image": "https://www.nerdfitness.com/wp-content/uploads/2019/06/NF-bodyweight-squat.gif"
+    },
+    {
+      "name": "Regular Push-ups",
+      "duration": "1 minute",
+      "reps": "10-15 reps",
+      "description": "Activates chest, shoulders, and triceps",
+      "image": "https://www.nerdfitness.com/wp-content/uploads/2019/01/knee-push-up.gif"
+    },
+      {
+      "name": "Push-ups",
+      "duration": "1 minute",
+      "reps": "10-15 reps",
+      "description": "Activates chest, shoulders, and triceps",
+      "image": "https://www.nerdfitness.com/wp-content/uploads/2019/01/push-up.gif"
+    },
+    {
+      "name": "High Knees",
+      "duration": "1 minute",
+      "reps": "30 seconds each",
+      "description": "Increases heart rate and warms up hip flexors",
+      "image": "https://barbend.com/wp-content/uploads/2024/05/high-knees-barbend-movement-gif-masters.gif"
+    },
+    {
+      "name": "Torso Twists",
+      "duration": "1 minute",
+      "reps": "20 twists",
+      "description": "Warms up core and spine rotation",
+      "image": "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExY20wcDJjdGc1Zm9nYWJtYzRhaGpkYnc5ZXNnNmYzMHMzejB1Nmc1biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/sgKj3XSrzE4ileIdxs/200.webp"
+    },
+    {
+      "name": "Wrist Circles",
+      "duration": "30 seconds",
+      "reps": "10 each direction",
+      "description": "Prepares wrists for lifting, prevents injury",
+      "image": "https://i.makeagif.com/media/1-16-2015/xVRTgn.gif"
+    }
+  ]
 }

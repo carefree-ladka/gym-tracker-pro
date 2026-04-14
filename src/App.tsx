@@ -1,10 +1,16 @@
 import { useState, useEffect, useCallback } from 'react'
-import { Header, WorkoutView, TabSwitcher, MealsView, AnimatedBackground } from './components'
+import {
+  Header,
+  WorkoutView,
+  TabSwitcher,
+  MealsView,
+  AnimatedBackground,
+  WarmUpView,
+} from './components'
 import { DayKey, TabType, WorkoutData } from './shared/types'
 import workoutData from './data/workoutData.json'
 
 function App() {
-  // Get initial values from URL params
   const getInitialDay = (): DayKey => {
     const params = new URLSearchParams(window.location.search)
     const day = params.get('day') as DayKey
@@ -23,13 +29,13 @@ function App() {
   const getInitialTab = (): TabType => {
     const params = new URLSearchParams(window.location.search)
     const tab = params.get('tab') as TabType
-    return tab === 'meals' ? 'meals' : 'workout'
+    const validTabs: TabType[] = ['workout', 'warmup', 'meals']
+    return validTabs.includes(tab) ? tab : 'workout'
   }
 
   const [selectedDay, setSelectedDay] = useState<DayKey>(getInitialDay())
   const [activeTab, setActiveTab] = useState<TabType>(getInitialTab())
 
-  // Update URL when day or tab changes
   useEffect(() => {
     const params = new URLSearchParams()
     params.set('day', selectedDay)
@@ -38,15 +44,21 @@ function App() {
     window.history.replaceState({}, '', newUrl)
   }, [selectedDay, activeTab])
 
-  // Preload first exercise image
   useEffect(() => {
     const data = workoutData as WorkoutData
-    const firstExercise = data.weeklySchedule[selectedDay].exercises[0]
-    if (firstExercise?.image) {
+    let imageUrl: string | undefined
+
+    if (activeTab === 'workout') {
+      imageUrl = data.weeklySchedule[selectedDay].exercises[0]?.image
+    } else if (activeTab === 'warmup') {
+      imageUrl = data.warmUp[0]?.image
+    }
+
+    if (imageUrl) {
       const link = document.createElement('link')
       link.rel = 'preload'
       link.as = 'image'
-      link.href = firstExercise.image
+      link.href = imageUrl
       link.fetchPriority = 'high'
       document.head.appendChild(link)
 
@@ -54,12 +66,11 @@ function App() {
         document.head.removeChild(link)
       }
     }
-  }, [selectedDay])
+  }, [selectedDay, activeTab])
 
   const data = workoutData as WorkoutData
   const currentWorkout = data.weeklySchedule[selectedDay]
 
-  // Memoize callbacks to prevent unnecessary re-renders
   const handleDayChange = useCallback((day: DayKey) => {
     setSelectedDay(day)
   }, [])
@@ -75,13 +86,24 @@ function App() {
         <Header userProfile={data.userProfile} />
         <TabSwitcher activeTab={activeTab} onTabChange={handleTabChange} />
 
-        <main id={activeTab === 'workout' ? 'workout-panel' : 'meals-panel'} role="tabpanel">
+        <main
+          id={
+            activeTab === 'workout'
+              ? 'workout-panel'
+              : activeTab === 'warmup'
+                ? 'warmup-panel'
+                : 'meals-panel'
+          }
+          role="tabpanel"
+        >
           {activeTab === 'workout' ? (
             <WorkoutView
               selectedDay={selectedDay}
               currentWorkout={currentWorkout}
               onDayChange={handleDayChange}
             />
+          ) : activeTab === 'warmup' ? (
+            <WarmUpView warmUpExercises={data.warmUp} />
           ) : (
             <MealsView dailyTargets={data.dailyTargets} mealPlan={data.mealPlan} />
           )}
