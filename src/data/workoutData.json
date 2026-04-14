@@ -1,0 +1,301 @@
+{
+  "userProfile": {
+    "weight": 73,
+    "height": "5'11\"",
+    "experience": "1 month",
+    "goal": "muscle_gain"
+  },
+  "weeklySchedule": {
+    "monday": {
+      "day": "Monday",
+      "focus": "Chest & Triceps",
+      "exercises": [
+        {
+          "name": "Bench Press",
+          "sets": 4,
+          "reps": "8-10",
+          "rest": "90s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Dumbbell_Bench_Press/0.jpg",
+          "tips": "Flat back, feet planted, controlled descent"
+        },
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 3,
+          "reps": "10-12",
+          "rest": "60s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Incline_Dumbbell_Press/0.jpg",
+          "tips": "Upper chest focus, don't flare elbows"
+        },
+        {
+          "name": "Tricep Pushdowns",
+          "sets": 3,
+          "reps": "12-15",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Triceps_Pushdown/0.jpg",
+          "tips": "Elbows tucked, full lockout at bottom"
+        },
+        {
+          "name": "Overhead Tricep Extension",
+          "sets": 3,
+          "reps": "10-12",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Triceps_Press/0.jpg",
+          "tips": "Full stretch at bottom for long head activation"
+        }
+      ]
+    },
+    "tuesday": {
+      "day": "Tuesday",
+      "focus": "Back & Biceps",
+      "exercises": [
+        {
+          "name": "Deadlifts",
+          "sets": 3,
+          "reps": "5-6",
+          "rest": "120s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Deadlift/0.jpg",
+          "tips": "Brace core, neutral spine — go light and prioritise form at this stage"
+        },
+        {
+          "name": "Lat Pulldowns",
+          "sets": 4,
+          "reps": "10-12",
+          "rest": "60s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Wide-Grip_Lat_Pulldown/0.jpg",
+          "tips": "Full stretch at top, pull bar to chin level"
+        },
+        {
+          "name": "Seated Cable Rows",
+          "sets": 3,
+          "reps": "10-12",
+          "rest": "60s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Seated_Cable_Rows/0.jpg",
+          "tips": "Squeeze shoulder blades together at end range"
+        },
+        {
+          "name": "Barbell Curls",
+          "sets": 3,
+          "reps": "10-12",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Curl/0.jpg",
+          "tips": "No swinging — strict form builds more muscle than heavy cheating"
+        }
+      ]
+    },
+    "wednesday": {
+      "day": "Wednesday",
+      "focus": "Rest or Light Cardio",
+      "exercises": [
+        {
+          "name": "Walking or Light Jogging",
+          "sets": 1,
+          "reps": "20-30 min",
+          "rest": "N/A",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Elliptical_Trainer/0.jpg",
+          "tips": "Active recovery — keep heart rate under 120 bpm"
+        },
+        {
+          "name": "Full Body Stretching",
+          "sets": 1,
+          "reps": "15 min",
+          "rest": "N/A",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hamstring_Stretch/0.jpg",
+          "tips": "Focus on chest, lats, and quads from prior days"
+        }
+      ]
+    },
+    "thursday": {
+      "day": "Thursday",
+      "focus": "Shoulders & Abs",
+      "exercises": [
+        {
+          "name": "Military Press",
+          "sets": 4,
+          "reps": "8-10",
+          "rest": "90s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Shoulder_Press/0.jpg",
+          "tips": "Core braced, press straight overhead — don't arch lower back"
+        },
+        {
+          "name": "Lateral Raises",
+          "sets": 3,
+          "reps": "12-15",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Side_Lateral_Raise/0.jpg",
+          "tips": "Lead with elbows, slight bend in arm throughout"
+        },
+        {
+          "name": "Rear Delt Flyes",
+          "sets": 3,
+          "reps": "12-15",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench/0.jpg",
+          "tips": "Critical for shoulder health and posture — never skip rear delts"
+        },
+        {
+          "name": "Planks",
+          "sets": 3,
+          "reps": "45-60s",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Plank/0.jpg",
+          "tips": "Squeeze glutes and abs simultaneously for full core engagement"
+        }
+      ]
+    },
+    "friday": {
+      "day": "Friday",
+      "focus": "Legs",
+      "exercises": [
+        {
+          "name": "Squats",
+          "sets": 4,
+          "reps": "8-10",
+          "rest": "120s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Barbell_Full_Squat/0.jpg",
+          "tips": "Depth first, add weight only when form is consistent"
+        },
+        {
+          "name": "Romanian Deadlifts",
+          "sets": 3,
+          "reps": "10-12",
+          "rest": "90s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Romanian_Deadlift/0.jpg",
+          "tips": "Hinge at hips, feel hamstring stretch — don't squat it"
+        },
+        {
+          "name": "Leg Press",
+          "sets": 3,
+          "reps": "12-15",
+          "rest": "60s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Leg_Press/0.jpg",
+          "tips": "Feet shoulder-width, full range of motion on every rep"
+        },
+        {
+          "name": "Calf Raises",
+          "sets": 4,
+          "reps": "15-20",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Standing_Calf_Raises/0.jpg",
+          "tips": "Pause at top and bottom for full contraction and stretch"
+        }
+      ]
+    },
+    "saturday": {
+      "day": "Saturday",
+      "focus": "Core & Mobility",
+      "note": "Replaced dedicated arm day — arms already get sufficient volume Mon (triceps) and Tue (biceps). A third arm session risks overtraining and elbow tendinitis at beginner stage.",
+      "exercises": [
+        {
+          "name": "Hanging Leg Raises",
+          "sets": 3,
+          "reps": "12-15",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Hanging_Pike/0.jpg",
+          "tips": "Control the swing — no momentum, slow and deliberate"
+        },
+        {
+          "name": "Cable Crunches",
+          "sets": 3,
+          "reps": "15-20",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Cable_Crunch/0.jpg",
+          "tips": "Crunch down toward hips, not forward — feel the abs contract"
+        },
+        {
+          "name": "Russian Twists",
+          "sets": 3,
+          "reps": "20 each side",
+          "rest": "45s",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Oblique_Crunches/0.jpg",
+          "tips": "Controlled rotation, engage obliques throughout"
+        },
+        {
+          "name": "Foam Rolling and Stretching",
+          "sets": 1,
+          "reps": "15 min",
+          "rest": "N/A",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/IT_Band_and_Glute_Stretch/0.jpg",
+          "tips": "Full body — release quads, lats, calves to prep for next week"
+        }
+      ]
+    },
+    "sunday": {
+      "day": "Sunday",
+      "focus": "Rest & Recovery",
+      "exercises": [
+        {
+          "name": "Yoga or Stretching",
+          "sets": 1,
+          "reps": "30 min",
+          "rest": "N/A",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/Kneeling_Hip_Flexor/0.jpg",
+          "tips": "Prioritise sleep — muscle is built during recovery, not in the gym"
+        },
+        {
+          "name": "Foam Rolling",
+          "sets": 1,
+          "reps": "15 min",
+          "rest": "N/A",
+          "image": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/IT_Band_and_Glute_Stretch/0.jpg",
+          "tips": "Release tension in quads, lats, and calves"
+        }
+      ]
+    }
+  },
+  "mealPlan": {
+    "breakfast": {
+      "time": "7:00 AM",
+      "items": ["2 Bananas 🍌🍌", "Black Coffee ☕", "4-5 Dates 🌴", "2 tbsp Peanut Butter 🥜"],
+      "calories": "~450 kcal",
+      "protein": "~12g"
+    },
+    "preworkout": {
+      "time": "30 min before gym",
+      "items": ["C4 Pre-Workout 💥", "5g Creatine 💊"],
+      "calories": "~25 kcal",
+      "protein": "0g"
+    },
+    "postworkout": {
+      "time": "Within 30 min after gym",
+      "items": ["Mass Gainer Shake 🥤", "1 Banana 🍌"],
+      "calories": "~600 kcal",
+      "protein": "~50g"
+    },
+    "afternoon": {
+      "time": "1:00 PM",
+      "items": [
+        "Sprouted Moong/Chickpeas 🌱",
+        "Grilled Chicken/Paneer 🍗",
+        "Brown Rice 🍚",
+        "Mixed Vegetables 🥗"
+      ],
+      "calories": "~650 kcal",
+      "protein": "~45g"
+    },
+    "evening": {
+      "time": "5:00 PM",
+      "items": ["Boiled Eggs (3-4) 🥚", "Almonds (10-12) 🌰", "Green Tea 🍵"],
+      "calories": "~350 kcal",
+      "protein": "~25g"
+    },
+    "night": {
+      "time": "8:00 PM",
+      "items": ["Grilled Fish/Chicken 🐟", "Quinoa/Roti 🫓", "Salad 🥗", "Yogurt 🥛"],
+      "calories": "~550 kcal",
+      "protein": "~40g"
+    },
+    "beforeBed": {
+      "time": "10:00 PM",
+      "items": ["Casein Protein/Milk 🥛", "1 tbsp Peanut Butter 🥜"],
+      "calories": "~250 kcal",
+      "protein": "~25g"
+    }
+  },
+  "dailyTargets": {
+    "calories": "3000-3200 kcal",
+    "protein": "140-160g",
+    "carbs": "350-400g",
+    "fats": "70-90g",
+    "water": "3-4 liters"
+  }
+}
